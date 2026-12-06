@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Local environment and Kubernetes credentials
+.env
+.env.*
+!.env.example
+.local/
+
+# OpenTofu working directories, state, and saved plans
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tofuplan
+crash.log
+crash.*.log
+
+# Local OpenTofu inputs, overrides, and CLI configuration
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+.tofurc
+tofu.rc
